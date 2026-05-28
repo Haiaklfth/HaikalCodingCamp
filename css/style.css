@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ==================
+   RESET & BASE
+   ================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ==================
+   HEADER
+   ================== */
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header p {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.theme-btn {
+  border: none;
+  background: #222;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.theme-btn:hover {
+  opacity: 0.8;
+}
+
+/* ==================
+   BALANCE CARD
+   ================== */
+
+.balance-card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.balance-card h2 {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.balance-card h1 {
+  font-size: 38px;
+  color: #2e7d32;
+}
+
+/* ==================
+   FORM
+   ================== */
+
+.form-section {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h2 {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #4f46e5;
+}
+
+#addCategoryBtn {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+#addCategoryBtn:hover {
+  opacity: 0.85;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.add-btn:hover {
+  opacity: 0.85;
+}
+
+/* ==================
+   SORT
+   ================== */
+
+.sort-section {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.sort-section h2 {
+  margin-bottom: 15px;
+}
+
+.sort-section select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* ==================
+   TRANSACTION LIST
+   ================== */
+
+.transaction-section {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.transaction-header {
+  margin-bottom: 15px;
+}
+
+.transaction-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.transaction-item {
+  background: #f8f9ff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.transaction-info h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.transaction-info p {
+  color: #666;
+  font-size: 14px;
+}
+
+.delete-btn {
+  border: none;
+  background: crimson;
+  color: white;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.delete-btn:hover {
+  opacity: 0.8;
+}
+
+/* ==================
+   CHART
+   ================== */
+
+.chart-section {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.chart-section h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.chart-container {
+  width: 100%;
+}
+
+/* ==================
+   FOOTER
+   ================== */
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 14px;
+}
+
+/* ==================
+   DARK MODE
+   ================== */
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+body.dark .balance-card,
+body.dark .form-section,
+body.dark .sort-section,
+body.dark .transaction-section,
+body.dark .chart-section {
+  background: #1f1f1f;
+  color: white;
+}
+
+body.dark input,
+body.dark select {
+  background: #2b2b2b;
+  color: white;
+  border: 1px solid #444;
+}
+
+body.dark .transaction-item {
+  background: #2b2b2b;
+}
+
+body.dark .header p,
+body.dark .transaction-info p,
+body.dark .footer {
+  color: #bbb;
+}
+
+/* ==================
+   RESPONSIVE
+   ================== */
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .balance-card h1 {
+    font-size: 32px;
+  }
+}
